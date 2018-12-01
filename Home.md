@@ -16,6 +16,21 @@ and that not all hardware devices will support all accelerations.</small>
 Please note that Emby may not support all accelerations offered by the hardware 
 and that not all hardware devices will support all accelerations.</smaller>
 
-The following accelerations are currently supported by Emby.
-Please note that Emby may not support all accelerations offered by the hardware 
-and that not all hardware devices will support all accelerations.
+<sample>The following accelerations are currently supported by Emby.</sample>
+
+<s>The following accelerations are currently supported by Emby.</s>
+
+<q>The following accelerations are currently supported by Emby.</q>
+
+<mark>The following accelerations are currently supported by Emby.</mark>
+
+<i>The following accelerations are currently supported by Emby.</i>
+
+<def>The following accelerations are currently supported by Emby.</def>
+
+<cite>The following accelerations are currently supported by Emby.</cite>
+
+<code>The following accelerations are currently supported by Emby.</code>
+
+
+
